@@ -1,0 +1,40 @@
+# GlowList
+
+A cosmetics discount app in Egypt.
+
+## Features / Highlights
+- Features are located in the `features` subfolder inside the `src` folder.  
+- The main screens are: **Home**, **Discover/Community**, **Search**, and **Profile**.  
+
+## Feature List
+- Admin dashboard  
+- Merchant dashboard  
+- Redemption API  
+- Wishlist  
+- Community / Articles  
+- Support and API docs  
+
+## Installation / Setup
+
+### Step-by-step
+
+1. Change into the project directory:  
+
+   cd GlowList
+2. to build the app run you must first install dependencies:
+    - npm install
+    - npx expo install 
+    - npx expo doctor 
+
+- then to build the ios and android folders run:
+    -  npx expo prebuild
+
+3. to run the app deveplopment build run 
+    - npx expo run:android
+    - npx expo run:ios
+    - you must have xcode simulator (if you have a Mac) and android studios simulator installed
+4. Go to functions and npm i (these are the firebase functions)
+    - cd functions
+    - npm i
+
+

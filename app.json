@@ -1,0 +1,148 @@
+{
+  "expo": {
+    "name": "Glow List",
+    "slug": "glowlist",
+    "version": "1.1.4",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "jsEngine": "hermes",
+    "assetBundlePatterns": [
+      "assets/**"
+    ],
+    "plugins": [
+      [
+        "@react-native-firebase/app",
+        {
+          "ios": {
+            "googleServicesFile": "./GoogleService-Info.plist",
+            "bundleId": "com.glowlist.app"
+          },
+          "android": {
+            "googleServicesFile": "./google-services.json",
+            "package": "com.glowlist.app"
+          }
+        }
+      ],
+      [
+        "@react-native-firebase/crashlytics",
+        {
+          "ios": {
+            "enable": true
+          },
+          "android": {
+            "enable": true
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      [
+        "expo-font",
+        false
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "modularHeaders": {
+              "FirebaseCoreInternal": true,
+              "FirebaseCore": true,
+              "FirebaseCoreExtension": true,
+              "FirebaseFirestore": true,
+              "FirebaseFirestoreInternal": true,
+              "FirebaseAuth": true,
+              "FirebaseStorage": true,
+              "FirebaseFunctions": true,
+              "GoogleUtilities": true
+            }
+          },
+          "android": {
+            "manifest": {
+              "application": {
+                "supportsScreens": {
+                  "largeScreens": false,
+                  "xlargeScreens": false
+                }
+              }
+            }
+          }
+        }
+      ],
+      "expo-background-task",
+      "expo-task-manager",
+      "react-native-compressor",
+      "expo-video",
+      "expo-secure-store",
+      [
+        "expo-navigation-bar",
+        {
+          "barStyle": "light-content",
+          "backgroundColor": "#00000000",
+          "translucent": true
+        }
+      ],
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "124ef868-5a9f-4b04-8d9b-b0650e446391"
+      },
+      "privacyPolicyUrl": "https://glowlist-privacy.tiiny.site/"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "android": {
+      "package": "com.glowlist.app",
+      "versionCode": 11,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "googleServicesFile": "./google-services.json",
+      "edgeToEdgeEnabled": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.glowlist.app",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "UIDeviceFamily": [
+          1
+        ],
+        "UIBackgroundModes": [
+          "fetch",
+          "processing"
+        ],
+        "NSCameraUsageDescription": "Allow merchants to scan QR codes and upload product photos/videos.",
+        "NSPhotoLibraryUsageDescription": "Allow merchants to select images and videos for their products and articles.",
+        "NSLocationWhenInUseUsageDescription": "Allow the app to open your native Maps app for in-store directions.",
+        "ITSAppUsesNonExemptEncryption": false,
+        "PrivacyPolicyURL": "https://glowlist-privacy.tiiny.site/"
+      },
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "androidStatusBar": {
+      "barStyle": "dark-content",
+      "translucent": true
+    },
+    "androidNavigationBar": {
+      "visible": "sticky-immersive",
+      "backgroundColor": "#00000000",
+      "barStyle": "dark-content"
+    }
+  }
+}
