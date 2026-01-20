@@ -1,37 +1,26 @@
 {
   "project_info": {
-    "project_number": "182977156521",
-    "firebase_url": "https://glowlist-1-default-rtdb.europe-west1.firebasedatabase.app",
-    "project_id": "glowlist-1",
-    "storage_bucket": "glowlist-1.firebasestorage.app"
+    "project_number": "820360863184",
+    "project_id": "glowlist-29970",
+    "storage_bucket": "glowlist-29970.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:182977156521:android:313373e5373739598a20b8",
+        "mobilesdk_app_id": "1:820360863184:android:ec7e3a74d1fb22c92aedd5",
         "android_client_info": {
           "package_name": "com.glowlist.app"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "182977156521-578msj4s5ea1954n844kv4dnq05i80h8.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDow8UY0nmDjI6qCuOJFinWxvzpiYelPNU"
+          "current_key": "AIzaSyAQ5yudDJSe6W1vBPmgDmp9x93E0zqpRzI"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "182977156521-578msj4s5ea1954n844kv4dnq05i80h8.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }
